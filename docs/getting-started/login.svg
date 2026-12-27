@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="420" viewBox="0 0 240 420" font-family="Arial, sans-serif">
+  <rect width="240" height="420" rx="28" fill="#f4f5f7" stroke="#333333" stroke-width="3"/>
+  <text x="120" y="90" font-size="20" text-anchor="middle" fill="#222222">Империя люстр</text>
+  <rect x="30" y="140" width="180" height="40" rx="8" fill="#ffffff" stroke="#999999"/>
+  <text x="42" y="165" font-size="14" fill="#777777">Эл. почта</text>
+  <rect x="30" y="196" width="180" height="40" rx="8" fill="#ffffff" stroke="#999999"/>
+  <text x="42" y="221" font-size="14" fill="#777777">Пароль</text>
+  <rect x="30" y="266" width="180" height="44" rx="8" fill="#2f6fdd"/>
+  <text x="120" y="294" font-size="16" text-anchor="middle" fill="#ffffff">Войти</text>
+</svg>

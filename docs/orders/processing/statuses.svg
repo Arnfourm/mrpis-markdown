@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="90" viewBox="0 0 460 90" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+  <rect width="460" height="90" fill="#ffffff"/>
+  <g fill="#e8eefc" stroke="#2f6fdd">
+    <rect x="4" y="25" width="72" height="40" rx="8"/><rect x="96" y="25" width="72" height="40" rx="8"/><rect x="188" y="25" width="92" height="40" rx="8"/><rect x="300" y="25" width="72" height="40" rx="8"/><rect x="384" y="25" width="72" height="40" rx="8"/>
+  </g>
+  <g fill="#222222">
+    <text x="40" y="50">Создан</text><text x="132" y="50">Оплачен</text><text x="234" y="50">Комплектуется</text><text x="336" y="50">Отправлен</text><text x="420" y="50">Доставлен</text>
+    <text x="86" y="50">→</text><text x="178" y="50">→</text><text x="290" y="50">→</text><text x="378" y="50">→</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="170" viewBox="0 0 320 170" font-family="Arial, sans-serif" font-size="14">
+  <rect width="320" height="170" rx="10" fill="#ffffff" stroke="#999999"/>
+  <g fill="#222222">
+    <text x="16" y="30" font-weight="bold">Товар</text><text x="190" y="30" font-weight="bold">Учёт</text><text x="255" y="30" font-weight="bold">Факт</text>
+    <text x="16" y="70">Люстра подвесная</text><text x="190" y="70">4</text><text x="255" y="70" fill="#c0392b">3</text>
+    <text x="16" y="105">Бра настенное</text><text x="190" y="105">6</text><text x="255" y="105">6</text>
+    <text x="16" y="140">Плафон сменный</text><text x="190" y="140">10</text><text x="255" y="140" fill="#1e8449">11</text>
+  </g>
+  <path d="M10 43 H310" stroke="#999999"/>
+</svg>
