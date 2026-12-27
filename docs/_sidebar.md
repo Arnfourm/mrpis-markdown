@@ -1,6 +1,7 @@
 * [Главная](/)
 * Начало работы
   * [Вход и права доступа](/getting-started/README.md)
+  * [Руководство в приложении](/getting-started/app/README.md)
 * Каталог и заказы
   * [Управление товарами](/catalog/products/README.md)
   * [Обработка заказов](/orders/processing/README.md)
