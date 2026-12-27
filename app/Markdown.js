@@ -3,7 +3,6 @@ import { Image, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensio
 import { SvgXml } from 'react-native-svg';
 import { marked } from 'marked';
 
-// SVG загружается как текст и рисуется через react-native-svg, остальные форматы через Image
 function Picture({ uri, alt }) {
   const maxWidth = useWindowDimensions().width - 32;
   const [svg, setSvg] = useState(null);
